@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/static/css/main.ba636ad0.chunk.css",
-    "main.js": "/static/js/main.dd97069f.chunk.js",
-    "main.js.map": "/static/js/main.dd97069f.chunk.js.map",
+    "main.js": "/static/js/main.327771ca.chunk.js",
+    "main.js.map": "/static/js/main.327771ca.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.eca1abd0.js",
     "runtime-main.js.map": "/static/js/runtime-main.eca1abd0.js.map",
     "static/js/2.a4fef635.chunk.js": "/static/js/2.a4fef635.chunk.js",
     "static/js/2.a4fef635.chunk.js.map": "/static/js/2.a4fef635.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.fa5f7221c60b4cbc7bbffcc3b25fd707.js": "/precache-manifest.fa5f7221c60b4cbc7bbffcc3b25fd707.js",
+    "precache-manifest.6de45b44ba0db6fde4891977a29a82c2.js": "/precache-manifest.6de45b44ba0db6fde4891977a29a82c2.js",
     "service-worker.js": "/service-worker.js",
     "static/css/main.ba636ad0.chunk.css.map": "/static/css/main.ba636ad0.chunk.css.map",
     "static/media/index.css": "/static/media/Montserrat-Regular.ee653992.ttf",
@@ -24,12 +24,12 @@
     "static/media/mercedes_logo.png": "/static/media/mercedes_logo.cff5f255.png",
     "static/media/tu_chemnitz_logo.png": "/static/media/tu_chemnitz_logo.e7d97ba4.png",
     "static/media/ultrahack_logo.png": "/static/media/ultrahack_logo.757fd218.png",
-    "static/media/yashar_picture.png": "/static/media/yashar_picture.9b72503a.png"
+    "static/media/yashar_picture.png": "/static/media/yashar_picture.3c5aa048.png"
   },
   "entrypoints": [
     "static/js/runtime-main.eca1abd0.js",
     "static/js/2.a4fef635.chunk.js",
     "static/css/main.ba636ad0.chunk.css",
-    "static/js/main.dd97069f.chunk.js"
+    "static/js/main.327771ca.chunk.js"
   ]
 }
