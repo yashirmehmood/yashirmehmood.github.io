@@ -571,7 +571,7 @@ const experience = {
           company: "Technische Universität Chemnitz",
           company_url: "https://www.tu-chemnitz.de/",
           logo_path: "tu_chemnitz_logo.png",
-          duration: "Oct 2023 – Feb 2026",
+          duration: "Oct 2023 – Aug 2026",
           location: "Chemnitz, Germany",
           description:
             "Developed data-driven applications combining Python and Unity3D for real-time data analysis and visualization. Designed and implemented data pipelines using FastAPI and Python. Built and evaluated ML models for predictive analysis and data insights. Developed REST APIs to enable integration between data systems and applications.",
@@ -862,7 +862,7 @@ const experienceLetters = [
   {
     company: "TU Chemnitz",
     role: "Research Assistant – Unity Developer",
-    duration: "Oct 2023 – Mar 2026",
+    duration: "Oct 2023 – Aug 2026",
     logo_path: "tu_chemnitz_logo.png",
     file: "/docs/experience-letters/TU_Chemnitz_Reference_Letter.pdf",
   },

@@ -60,6 +60,12 @@
   height: auto;
 }
 
+.contact-heading-img-div > img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
 .blog-heading-img-div > * {
   max-width: 100%;
   height: auto;
