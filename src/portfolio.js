@@ -882,6 +882,20 @@ const experienceLetters = [
   },
 ];
 
+// Degree Certificates
+const degreeCertificates = [
+  {
+    title: "M.Sc. Automotive Software Engineering",
+    university: "Technische Universität Chemnitz",
+    file: "/docs/degrees/Masters_Degree.pdf",
+  },
+  {
+    title: "B.Sc. Software Engineering",
+    university: "International Islamic University Islamabad",
+    file: "/docs/degrees/Bachlors_Degree.pdf",
+  },
+];
+
 // Academic Transcripts
 const transcripts = [
   {
@@ -976,5 +990,6 @@ export {
   gameProjects,
   experienceLetters,
   transcripts,
+  degreeCertificates,
   contactPageData,
 };

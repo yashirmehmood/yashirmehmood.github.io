@@ -6,9 +6,56 @@ import Educations from "../../containers/education/Educations";
 import Certifications from "../../containers/certifications/Certifications";
 import CompetitiveSites from "../../components/competitiveSites/CompetitiveSites";
 import EducationImg from "./EducationImg";
-import { competitiveSites, certifications, transcripts } from "../../portfolio";
+import {
+  competitiveSites,
+  certifications,
+  transcripts,
+  degreeCertificates,
+} from "../../portfolio";
 import "./EducationComponent.css";
 import { Fade } from "react-reveal";
+
+function DocumentSection({ theme, title, docs, icon, iconLabel }) {
+  return (
+    <Fade bottom duration={2000} distance="40px">
+      <div className="transcripts-section">
+        <h2 className="transcripts-title" style={{ color: theme.text }}>
+          {title}
+        </h2>
+        <div className="transcripts-grid">
+          {docs.map((d, i) => (
+            <a
+              key={i}
+              href={d.file}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transcript-card"
+              style={{
+                background: theme.highlight,
+                borderColor: theme.imageHighlight,
+              }}
+            >
+              <span className="transcript-icon" role="img" aria-label={iconLabel}>
+                {icon}
+              </span>
+              <div className="transcript-info">
+                <div className="transcript-degree" style={{ color: theme.text }}>
+                  {d.title}
+                </div>
+                <div className="transcript-uni" style={{ color: theme.secondaryText }}>
+                  {d.university}
+                </div>
+              </div>
+              <span className="transcript-action" style={{ color: theme.imageHighlight }}>
+                View PDF →
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </Fade>
+  );
+}
 
 class Education extends Component {
   render() {
@@ -35,42 +82,20 @@ class Education extends Component {
           </Fade>
           <Educations theme={this.props.theme} />
 
-          {/* Transcripts Section */}
-          <Fade bottom duration={2000} distance="40px">
-            <div className="transcripts-section">
-              <h2 className="transcripts-title" style={{ color: theme.text }}>
-                Academic Transcripts
-              </h2>
-              <div className="transcripts-grid">
-                {transcripts.map((t, i) => (
-                  <a
-                    key={i}
-                    href={t.file}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="transcript-card"
-                    style={{
-                      background: theme.highlight,
-                      borderColor: theme.imageHighlight,
-                    }}
-                  >
-                    <span className="transcript-icon" role="img" aria-label="graduation cap">🎓</span>
-                    <div className="transcript-info">
-                      <div className="transcript-degree" style={{ color: theme.text }}>
-                        {t.title}
-                      </div>
-                      <div className="transcript-uni" style={{ color: theme.secondaryText }}>
-                        {t.university}
-                      </div>
-                    </div>
-                    <span className="transcript-action" style={{ color: theme.imageHighlight }}>
-                      View PDF →
-                    </span>
-                  </a>
-                ))}
-              </div>
-            </div>
-          </Fade>
+          <DocumentSection
+            theme={theme}
+            title="Degree Certificates"
+            docs={degreeCertificates}
+            icon="📜"
+            iconLabel="scroll"
+          />
+          <DocumentSection
+            theme={theme}
+            title="Academic Transcripts"
+            docs={transcripts}
+            icon="🎓"
+            iconLabel="graduation cap"
+          />
 
           {certifications.certifications.length > 0 ? (
             <Certifications theme={this.props.theme} />
