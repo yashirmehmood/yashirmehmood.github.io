@@ -87,3 +87,9 @@ GitHub Pages serves `index.html` from the root of `main` at **https://yashirmehm
 - Email: yashirbajwa1464@gmail.com
 - LinkedIn: [yashar-mahmood-911230b1](https://www.linkedin.com/in/yashar-mahmood-911230b1/)
 - GitHub: [yashirmehmood](https://github.com/yashirmehmood)
+
+---
+
+## Credits
+
+Based on [masterPortfolio](https://github.com/ashutosh1919/masterPortfolio) by Ashutosh Hathidara, used under the MIT License. See [LICENSE](LICENSE).
